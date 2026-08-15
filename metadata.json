@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Retreat",
+  "description": "A luxury boutique eco-resort retreat experience featuring sanctuaries, suites, nature immersions, and seamless booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
