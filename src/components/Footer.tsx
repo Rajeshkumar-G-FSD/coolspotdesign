@@ -19,12 +19,14 @@ export const Footer: React.FC<FooterProps> = ({
     <footer id="main-footer" className="bg-[#F8F7F4] pt-20 pb-16 px-6 sm:px-8 border-t border-[#E8E6DF]">
       <div className="max-w-xl mx-auto flex flex-col items-center text-center space-y-10">
         {/* Brand & Tagline */}
-        <div className="space-y-3">
-          <h3 className="font-serif text-2xl sm:text-3xl tracking-[0.22em] uppercase font-light text-[#1E231F]">
-            LUXE RETREAT
-          </h3>
+        <div className="space-y-3 flex flex-col items-center">
+          <img
+            src="/images/coolspot_roundlogo-removebg-preview.png"
+            alt="Coolspot Cottage"
+            className="h-24 w-24 sm:h-28 sm:w-28 rounded-full shadow-sm"
+          />
           <p className="text-xs sm:text-sm text-[#5C645D] font-light tracking-wide">
-            A sanctuary of organic sophistication.
+            Relax, Refresh, Reconnect with Nature.
           </p>
         </div>
 
@@ -70,7 +72,7 @@ export const Footer: React.FC<FooterProps> = ({
         {/* Divider & Copyright */}
         <div className="w-full pt-10 border-t border-[#EAE8E0]">
           <p className="text-[11px] sm:text-xs text-[#7A837C] font-light tracking-wider">
-            © 2024 Luxe Retreat. All Rights Reserved.
+            © {new Date().getFullYear()} Coolspot Cottage. All Rights Reserved.
           </p>
         </div>
       </div>

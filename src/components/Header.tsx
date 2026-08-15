@@ -62,13 +62,11 @@ export const Header: React.FC<HeaderProps> = ({
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             className="text-left group cursor-pointer focus:outline-none"
           >
-            <span
-              className={`font-serif text-xl sm:text-2xl tracking-[0.22em] uppercase font-light transition-colors duration-300 ${
-                isScrolled ? 'text-[#1E231F]' : 'text-white drop-shadow-xs'
-              }`}
-            >
-              LUXE RETREAT
-            </span>
+            <img
+              src="/images/coolspot_roundlogo-removebg-preview.png"
+              alt="Coolspot Cottage"
+              className="h-12 sm:h-14 w-12 sm:w-14 rounded-full object-cover shadow-md transition-transform duration-300 group-hover:scale-105"
+            />
           </button>
 
           {/* Desktop Quick Nav Links */}
@@ -154,14 +152,11 @@ export const Header: React.FC<HeaderProps> = ({
               {/* Drawer Header */}
               <div>
                 <div className="flex items-center justify-between border-b border-[#E8E6DF] pb-6">
-                  <div>
-                    <span className="font-serif text-xl tracking-[0.2em] uppercase font-light text-[#1E231F]">
-                      LUXE RETREAT
-                    </span>
-                    <p className="text-xs text-[#7A837C] tracking-wider mt-1">
-                      A sanctuary of organic sophistication
-                    </p>
-                  </div>
+                  <img
+                    src="/images/coolspot_roundlogo-removebg-preview.png"
+                    alt="Coolspot Cottage"
+                    className="h-16 w-16 rounded-full shadow-sm"
+                  />
                   <button
                     id="close-drawer-btn"
                     onClick={() => setIsMenuOpen(false)}

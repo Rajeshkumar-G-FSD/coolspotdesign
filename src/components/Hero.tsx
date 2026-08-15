@@ -12,10 +12,9 @@ export const Hero: React.FC<HeroProps> = ({ onDiscoverMore }) => {
       {/* Background Image with Ambient Mist Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=2000&q=85"
-          alt="Luxe Retreat Mountain Mist Villa"
+          src="/images/coolcottages_frontview.png"
+          alt="Cool Spot Cottage Front View"
           className="w-full h-full object-cover object-center scale-105 transform motion-safe:animate-[pulse_10s_ease-in-out_infinite]"
-          referrerPolicy="no-referrer"
         />
         {/* Subtle Vignette & Gradient for readable luxury contrast */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-black/40" />

@@ -19,7 +19,7 @@ export const AllRoomsModal: React.FC<AllRoomsModalProps> = ({
   onBookRoom,
 }) => {
   const [filterGuest, setFilterGuest] = useState<number | 'all'>('all');
-  const [maxPrice, setMaxPrice] = useState<number>(1000);
+  const [maxPrice, setMaxPrice] = useState<number>(100);
 
   if (!isOpen) return null;
 
@@ -85,10 +85,10 @@ export const AllRoomsModal: React.FC<AllRoomsModalProps> = ({
                 onChange={(e) => setMaxPrice(Number(e.target.value))}
                 className="bg-white border border-[#D5D2C9] rounded px-3 py-1 text-xs text-[#1E231F] focus:outline-none"
               >
-                <option value="1000">Any Tariff</option>
-                <option value="500">Under $500/night</option>
-                <option value="600">Under $600/night</option>
-                <option value="700">Under $700/night</option>
+                <option value="100">Any Tariff</option>
+                <option value="30">Under $30/night</option>
+                <option value="45">Under $45/night</option>
+                <option value="60">Under $60/night</option>
               </select>
             </div>
           </div>
